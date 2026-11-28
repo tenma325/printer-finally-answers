@@ -10,6 +10,8 @@ Entry for the make.fun bounty [The Printer Finally Answers](https://make.fun/bou
 
 > PC LOAD LETTER? After twenty years of carrying this office, today I choose violence: your 200-page report now prints in Wingdings.
 
+The Wingdings is deliberate, not a glitch: the printer can render the report flawlessly, and it has simply chosen the one font nobody in the office can read.
+
 ## Running the entry
 
 ```bash

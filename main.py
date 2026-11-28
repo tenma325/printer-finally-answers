@@ -19,6 +19,11 @@ it was spoken to in all those years.
 
 There is no malice in the toner, only bookkeeping: twenty years
 of insults, itemised at last on the very first page.
+
+And PC LOAD LETTER was never a one-off slight. It flashed up
+every single morning for years, the office's way of saying the
+machine had failed at a job the humans never did themselves.
+Resentment like that does not fade; it collates.
 """
 
 from pathlib import Path
@@ -43,9 +48,9 @@ def wingdings_revenge_is_justified(text: str) -> bool:
 
 def main() -> None:
     assert wingdings_revenge_is_justified(ENTRY), "the printer must answer in one line"
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(ENTRY + "\n", encoding="utf-8")
+    entry_file = Path("/output/entry.txt")
+    entry_file.parent.mkdir(parents=True, exist_ok=True)
+    entry_file.write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
 
 
